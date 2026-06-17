@@ -1,0 +1,12 @@
+node_modules
+.next
+.open-next
+.wrangler
+.pnpm-store
+out
+.env
+.env*.local
+!.env.example
+.vercel
+dev-server.log
+*.tsbuildinfo
